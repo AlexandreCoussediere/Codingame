@@ -36,7 +36,7 @@ Les puzzles sont classés par niveau de difficulté croissant :
 codingame-nsi/
 ├── README.md                  # Présentation générale et sommaire
 ├── 01-facile/                 # Bases, boucles, conditions, tableaux 1D
-│   └── onboarding/
+│   └── onboarding/            # Exemple de dossier
 │       ├── README.md          # Fiche de conception théorique
 │       └── solution.py        # Implémentation Python documentée et testée
 ├── 02-moyen/                  # Dichotomie, dictionnaires, matrices 2D, parcours
