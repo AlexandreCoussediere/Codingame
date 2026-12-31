@@ -49,10 +49,10 @@ codingame-nsi/
 
 ### 🟢 Niveau Facile
 
-| Puzzle | Notions NSI mobilisées | Complexité | Dossier |
+| Puzzle | Compétences codingame | Complexité | Dossier |
 | :--- | :--- | :---: | :---: |
-| **Onboarding** | Types de base, Conditions, Boucle `while` | O(1) par tour | [Voir la fiche](./01-facile/onboarding/) |
-| *Prochain puzzle...* | *À venir* | - | - |
+| **Onboarding** | Conditions | O(1) par tour | [Voir la fiche](./01-facile/onboarding/) |
+| **Power of Thor - Episode 1** | Conditions | O(1) sur la partie | [Voir la fiche](.01-facile/Power_of_thor_episode_1) |
 
 ### 🟡 Niveau Moyen
 
